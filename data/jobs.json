@@ -1,0 +1,484 @@
+[
+  {
+    "id": "GJOB15490-pmgcc",
+    "organization": "পোস্টমাস্টার জেনারেল-এর কার্যালয়, কেন্দ্রীয় সার্কেল, ঢাকা-১০০০",
+    "apply_url": "https://pmgcc.teletalk.com.bd",
+    "application_start": "৩০-১১-২০২৬ খ্রিষ্টাব্দ সকাল ১০:০০ ঘটিকা",
+    "application_end": "৩০-১২-২০২৬ খ্রিষ্টাব্দ বিকাল ৫:০০ ঘটিকা",
+    "deadline_iso": "2026-12-30T11:00:00.000Z",
+    "advertisement_no": "14.31.00000.207.11.0001.26.69",
+    "circular_has_match": true,
+    "shortlisted_posts": [
+      {
+        "serial_no": "১",
+        "post_title": "পোস্টম্যান",
+        "grade_and_scale": "গ্রেড-১৭, বেতনস্কেল: ২১,৪০০-৫১,৯০০/-",
+        "total_vacancies": "১৩",
+        "education_exact_text": "মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় দ্বিতীয় বিভাগ বা সমমানের সিজিপিএ-তে উত্তীর্ণ।",
+        "other_conditions": "None",
+        "experience_required": false,
+        "eligible_districts_summary": "ঢাকা বিভাগ, ময়মনসিংহ বিভাগ, টাঙ্গাইল বিভাগ, জামালপুর বিভাগ-এর আওতাধীন নির্দিষ্ট জেলা ও উপজেলাসমূহ",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "৮",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "নির্দিষ্ট জেলাসমূহ (ঢাকা উত্তর/দক্ষিণ সিটি কর্পোরেশন ব্যতীত)"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, টাঙ্গাইল বিভাগ, টাঙ্গাইল",
+            "vacancies": "৩",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জের চৌহালী উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, জামালপুর বিভাগ, জামালপুর",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "জামালপুর ও শেরপুর জেলা এবং কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর, শেরপুর এবং কুড়িগ্রামের চর রাজিবপুর ও রৌমারী উপজেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "২",
+        "post_title": "মেইল গার্ড",
+        "grade_and_scale": "গ্রেড-১৭, বেতনস্কেল: ২১,৪০০-৫১,৯০০/-",
+        "total_vacancies": "১",
+        "education_exact_text": "কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় দ্বিতীয় বিভাগ বা সমমানের সিজিপিএ-তে উত্তীর্ণ।",
+        "other_conditions": "None",
+        "experience_required": false,
+        "eligible_districts_summary": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ জেলা।",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, আরএমএস ডি-বিভাগ, ঢাকা",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "তালিকাভুক্ত জেলাসমূহ"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "৪",
+        "post_title": "প্যাকার",
+        "grade_and_scale": "গ্রেড-১৯, বেতনস্কেল: ২০,৫০০-৪৯,৬০০/-",
+        "total_vacancies": "৫৮",
+        "education_exact_text": "(ক) কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ এবং (খ) সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "other_conditions": "সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "experience_required": false,
+        "eligible_districts_summary": "কেন্দ্রীয় সার্কেল ও সংশ্লিষ্ট ইউনিটসমূহের আওতায় নির্ধারিত জেলা ও উপজেলাসমূহ",
+        "eligible_units": [
+          {
+            "unit_name": "পোস্টমাস্টার জেনারেল-এর দপ্তর, কেন্দ্রীয় সার্কেল, ঢাকা",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, জামালপুর, শেরপুর, নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা, কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা ও সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "নির্ধারিত জেলা ও উপজেলাসমূহ (ঢাকা উত্তর/দক্ষিণ সিটি কর্পোরেশন ব্যতীত)"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "২৪",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ঢাকা (সিটি কর্পোরেশন ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "১০",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, টাঙ্গাইল বিভাগ, টাঙ্গাইল",
+            "vacancies": "৫",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জের চৌহালী উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, জামালপুর বিভাগ, জামালপুর",
+            "vacancies": "৮",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "জামালপুর ও শেরপুর জেলা এবং কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর, শেরপুর এবং কুড়িগ্রামের চর রাজিবপুর ও রৌমারী উপজেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, ময়মনসিংহ প্রধান ডাকঘর, ময়মনসিংহ",
+            "vacancies": "৭",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ময়মনসিংহ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ জেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, জামালপুর প্রধান ডাকঘর, জামালপুর",
+            "vacancies": "৩",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "জামালপুর জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর জেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "৫",
+        "post_title": "মেইল ক্যারিয়ার",
+        "grade_and_scale": "গ্রেড-১৯, বেতনস্কেল: ২০,৫০০-৪৯,৬০০/-",
+        "total_vacancies": "৪৮",
+        "education_exact_text": "(ক) কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ এবং (খ) সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "other_conditions": "সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "experience_required": false,
+        "eligible_districts_summary": "আরএমএস ডি-বিভাগ ও ময়মনসিংহ বিভাগের আওতাধীন নির্ধারিত জেলা ও উপজেলাসমূহ",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, আরএমএস ডি-বিভাগ, ঢাকা",
+            "vacancies": "৪৭",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "তালিকাভুক্ত জেলাসমূহ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "৬",
+        "post_title": "প্যাকার কাম মেইল ক্যারিয়ার",
+        "grade_and_scale": "গ্রেড-১৯, বেতনস্কেল: ২০,৫০০-৪৯,৬০০/-",
+        "total_vacancies": "৬",
+        "education_exact_text": "(ক) কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ এবং (খ) সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "other_conditions": "সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "experience_required": false,
+        "eligible_districts_summary": "ঢাকা বিভাগ, ময়মনসিংহ বিভাগ, জামালপুর বিভাগ ও কিশোরগঞ্জ প্রধান ডাকঘরের অধীনস্থ জেলা/উপজেলা",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ঢাকা (সিটি কর্পোরেশন ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "২",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, জামালপুর বিভাগ, জামালপুর",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "জামালপুর ও শেরপুর জেলা এবং কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর, শেরপুর এবং কুড়িগ্রামের চর রাজিবপুর ও রৌমারী উপজেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, কিশোরগঞ্জ প্রধান ডাকঘর, কিশোরগঞ্জ",
+            "vacancies": "২",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "কিশোরগঞ্জ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "কিশোরগঞ্জ জেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "৭",
+        "post_title": "অফিস সহায়ক (এমএলএসএস)",
+        "grade_and_scale": "গ্রেড-২০, বেতনস্কেল: ২০,০০০-৪৮,৪০০/-",
+        "total_vacancies": "১২",
+        "education_exact_text": "কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ।",
+        "other_conditions": "None",
+        "experience_required": false,
+        "eligible_districts_summary": "কেন্দ্রীয় সার্কেল ও সংশ্লিষ্ট ইউনিটসমূহের আওতাধীন জেলা ও উপজেলাসমূহ",
+        "eligible_units": [
+          {
+            "unit_name": "পোস্টমাস্টার জেনারেল-এর দপ্তর, কেন্দ্রীয় সার্কেল, ঢাকা",
+            "vacancies": "৪",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, জামালপুর, শেরপুর, নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা, কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা ও সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "নির্ধারিত জেলা ও উপজেলাসমূহ (ঢাকা উত্তর/দক্ষিণ সিটি কর্পোরেশন ব্যতীত)"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "৩",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ঢাকা (সিটি কর্পোরেশন ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, জামালপুর বিভাগ, জামালপুর",
+            "vacancies": "২",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "জামালপুর ও শেরপুর জেলা এবং কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর, শেরপুর এবং কুড়িগ্রামের চর রাজিবপুর ও রৌমারী উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, কিশোরগঞ্জ বিভাগ, কিশোরগঞ্জ",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "কিশোরগঞ্জ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "কিশোরগঞ্জ জেলা (ভৈরব উপজেলায় বিদ্যমান শূন্য পদের জন্য)"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, আরএমএস ডি-বিভাগ, ঢাকা",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "তালিকাভুক্ত জেলাসমূহ"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, জামালপুর প্রধান ডাকঘর, জামালপুর",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "জামালপুর জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর জেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "১০",
+        "post_title": "রানার",
+        "grade_and_scale": "গ্রেড-২০, বেতনস্কেল: ২০,০০০-৪৮,৪০০/-",
+        "total_vacancies": "২৯",
+        "education_exact_text": "(ক) কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ এবং (খ) সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "other_conditions": "সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "experience_required": false,
+        "eligible_districts_summary": "ঢাকা বিভাগ, ময়মনসিংহ বিভাগ, টাঙ্গাইল বিভাগ, জামালপুর বিভাগ ও ময়মনসিংহ প্রধান ডাকঘরের অধীনস্থ জেলা/উপজেলা",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "১০",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ঢাকা (সিটি কর্পোরেশন ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "১০",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, টাঙ্গাইল বিভাগ, টাঙ্গাইল",
+            "vacancies": "৭",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জের চৌহালী উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, জামালপুর বিভাগ, জামালপুর",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "জামালপুর ও শেরপুর জেলা এবং কুড়িগ্রাম জেলাধীন চর রাজিবপুর ও রৌমারী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর, শেরপুর এবং কুড়িগ্রামের চর রাজিবপুর ও রৌমারী উপজেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, ময়মনসিংহ প্রধান ডাকঘর, ময়মনসিংহ",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ময়মনসিংহ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ জেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      },
+      {
+        "serial_no": "১১",
+        "post_title": "নিরাপত্তা প্রহরী",
+        "grade_and_scale": "গ্রেড-২০, বেতনস্কেল: ২০,০০০-৪৮,৪০০/-",
+        "total_vacancies": "১০",
+        "education_exact_text": "(ক) কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ এবং (খ) সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "other_conditions": "সুস্বাস্থ্যের অধিকারী হতে হবে।",
+        "experience_required": false,
+        "eligible_districts_summary": "ঢাকা, ময়মনসিংহ, টাঙ্গাইল, কিশোরগঞ্জ, জামালপুর জেলা এবং সংশ্লিষ্ট অন্যান্য জেলা/উপজেলাসমূহ",
+        "eligible_units": [
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ঢাকা বিভাগ, ঢাকা",
+            "vacancies": "২",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ঢাকা (উত্তর ও দক্ষিণ সিটি কর্পোরেশনভুক্ত এলাকা ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ঢাকা (সিটি কর্পোরেশন ব্যতীত), গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ ও মানিকগঞ্জ"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, ময়মনসিংহ বিভাগ, ময়মনসিংহ",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "ময়মনসিংহ ও নেত্রকোণা জেলা এবং সুনামগঞ্জ জেলাধীন মধ্যনগর ও ধর্মপাশা উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ, নেত্রকোণা এবং সুনামগঞ্জের মধ্যনগর ও ধর্মপাশা উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, টাঙ্গাইল বিভাগ, টাঙ্গাইল",
+            "vacancies": "১",
+            "scope": "conditional_upazila",
+            "eligible_districts_raw": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জ জেলাধীন চৌহালী উপজেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "টাঙ্গাইল জেলা এবং সিরাজগঞ্জের চৌহালী উপজেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, কিশোরগঞ্জ বিভাগ, কিশোরগঞ্জ",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "কিশোরগঞ্জ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "কিশোরগঞ্জ জেলা"
+          },
+          {
+            "unit_name": "ডেপুটি পোস্টমাস্টার জেনারেল-এর কার্যালয়, আরএমএস ডি-বিভাগ, ঢাকা",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ঢাকা, গাজীপুর, নরসিংদী, নারায়ণগঞ্জ, মুন্সীগঞ্জ, মানিকগঞ্জ, টাঙ্গাইল, কিশোরগঞ্জ, ময়মনসিংহ, নেত্রকোণা, জামালপুর, শেরপুর, চট্টগ্রাম, কক্সবাজার, বান্দরবান, রাঙ্গামাটি, খাগড়াছড়ি, কুমিল্লা, চাঁদপুর, ব্রাহ্মণবাড়িয়া, নোয়াখালী, লক্ষ্মীপুর, ফেনী, সিলেট, সুনামগঞ্জ, মৌলভীবাজার, হবিগঞ্জ জেলা।",
+            "user_eligibility": "unknown",
+            "eligibility_note": "তালিকাভুক্ত জেলাসমূহ"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, ময়মনসিংহ প্রধান ডাকঘর, ময়মনসিংহ",
+            "vacancies": "২",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "ময়মনসিংহ জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "ময়মনসিংহ জেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, টাঙ্গাইল প্রধান ডাকঘর, টাঙ্গাইল",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "টাঙ্গাইল জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "টাঙ্গাইল জেলা"
+          },
+          {
+            "unit_name": "সহকারী পোস্টমাস্টার জেনারেল-কাম-পোস্টমাস্টার-এর কার্যালয়, জামালপুর প্রধান ডাকঘর, জামালপুর",
+            "vacancies": "১",
+            "scope": "specific_districts",
+            "eligible_districts_raw": "জামালপুর জেলা",
+            "user_eligibility": "unknown",
+            "eligibility_note": "জামালপুর জেলা"
+          }
+        ],
+        "matched_rule": "SSC/সমমান পাস"
+      }
+    ],
+    "skipped_near_matches": [
+      {
+        "serial_no": "৩",
+        "post_title": "স্ট্যাম্প ভেন্ডার",
+        "skip_reason": "SSC matched but requires 3 years practical experience in relevant work"
+      },
+      {
+        "serial_no": "৮",
+        "post_title": "বাবুর্চি/অ্যাটেনডেন্ট",
+        "skip_reason": "Requires Class 8 / JSC education and cooking experience (SSC not required)"
+      },
+      {
+        "serial_no": "৯",
+        "post_title": "পরিচ্ছন্নতা কর্মী (সুইপার)",
+        "skip_reason": "Requires Class 8 / JSC education (SSC not required)"
+      }
+    ],
+    "pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795944844593.pdf",
+    "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15490",
+    "pdf_sha256": "16421ada00fcc7ae4007b0e1605e46173f86c96cb62b0e3d11feb435042a180c",
+    "discovered_at": "2026-12-30T10:34:16+06:00",
+    "status": "active"
+  },
+  {
+    "id": "GJOB15896-dscc",
+    "organization": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+    "apply_url": "http://dscc.teletalk.com.bd",
+    "application_start": "৩০ ডিসেম্বর, ২০২৩ সকাল ১০:০০ টা",
+    "application_end": "২০ জানুয়ারি, ২০২৪ বিকাল ৫:০০ টা",
+    "deadline_iso": "2027-01-20T11:00:00.000Z",
+    "advertisement_no": "46.207.000.03.01.635.2024-1061",
+    "circular_has_match": false,
+    "shortlisted_posts": [],
+    "skipped_near_matches": [
+      {
+        "serial_no": "৫",
+        "post_title": "লেজার কিপার",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      },
+      {
+        "serial_no": "৬",
+        "post_title": "রেন্ট এসিস্টেন্ট",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      },
+      {
+        "serial_no": "৭",
+        "post_title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      },
+      {
+        "serial_no": "৮",
+        "post_title": "হিসাব সহকারী",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      },
+      {
+        "serial_no": "৯",
+        "post_title": "গ্রহণ ও বিতরণ সহকারী",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      },
+      {
+        "serial_no": "১১",
+        "post_title": "কার্য সহকারী",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান) which is higher than SSC"
+      }
+    ],
+    "pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798524465768.pdf",
+    "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15896",
+    "pdf_sha256": "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577",
+    "discovered_at": "2026-12-30T10:34:56+06:00",
+    "status": "active"
+  }
+]

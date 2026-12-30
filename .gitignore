@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Temporary downloaded PDFs (never commit circulars to git)
+*.pdf
+tmp_pdfs/
+temp/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

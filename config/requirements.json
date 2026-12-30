@@ -1,0 +1,18 @@
+{
+  "education_match_phrases": [
+    "কোনো স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ",
+    "কোন স্বীকৃত বোর্ড হতে মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ",
+    "মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ",
+    "মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় দ্বিতীয় বিভাগ বা সমমানের সিজিপিএ-তে উত্তীর্ণ",
+    "মাধ্যমিক স্কুল সার্টিফিকেট বা সমমান",
+    "এসএসসি বা সমমান",
+    "SSC or equivalent"
+  ],
+  "exclude_if_experience_required": true,
+  "allow_physical_health_condition": true,
+  "home_district": "",
+  "home_upazila": "",
+  "filter_mode": "highlight",
+  "optional_district_filter": "",
+  "optional_post_keywords": []
+}

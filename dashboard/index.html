@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BD Govt Job Circular Hunter — SSC Shortlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to job listings</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">BD</span>
+        <div>
+          <h1 class="site-title">Bangladesh Govt Job Hunter</h1>
+          <p class="site-subtitle">Automated SSC-level circular monitor for <code>alljobs.teletalk.com.bd</code></p>
+        </div>
+      </div>
+      <div class="status-strip" aria-label="Last scan status">
+        <div class="stat-pill">
+          <span class="stat-label">Last Checked</span>
+          <span class="stat-value" id="stat-last-checked">—</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">New PDFs (Last Run)</span>
+          <span class="stat-value" id="stat-new-pdfs">0</span>
+        </div>
+        <div class="stat-pill stat-pill-accent">
+          <span class="stat-label">Active Shortlisted</span>
+          <span class="stat-value" id="stat-active-posts">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <div id="load-alert" class="alert-banner" role="alert" hidden></div>
+
+    <section class="controls-card" aria-label="Search and eligibility filters">
+      <div class="area-toggle-bar">
+        <fieldset class="toggle-fieldset">
+          <legend class="toggle-legend">Area eligibility view</legend>
+          <div class="segmented-toggle">
+            <label class="toggle-option">
+              <input type="radio" name="area-mode" value="all" checked>
+              <span>All Matching Jobs</span>
+            </label>
+            <label class="toggle-option">
+              <input type="radio" name="area-mode" value="eligible">
+              <span>Eligible for My Area</span>
+            </label>
+          </div>
+        </fieldset>
+        <p class="area-status-note" id="area-status-note">
+          Set <code>home_district</code> in <code>config/requirements.json</code> or pick a district below to highlight eligibility.
+        </p>
+      </div>
+
+      <div class="controls-grid">
+        <div class="field">
+          <label for="search-input">Search posts, organizations, units, or districts</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="e.g. Runner, PMGCC, সাতক্ষীরা, তালা, অফিস সহায়ক"
+            autocomplete="off"
+          >
+        </div>
+        <div class="field">
+          <label for="district-filter">District / Area check</label>
+          <select id="district-filter">
+            <option value="">Use config / all districts</option>
+          </select>
+        </div>
+        <div class="field field-action">
+          <button type="button" id="clear-filters" class="btn btn-secondary">Clear filters</button>
+        </div>
+      </div>
+
+      <div class="badge-legend" aria-label="Eligibility badge legend">
+        <span class="elig-badge elig-eligible">যোগ্য</span>
+        <span>Clearly eligible for your area</span>
+        <span class="elig-badge elig-conditional">যাচাই করুন</span>
+        <span>Upazila/exclusion condition or district not set — open PDF to verify</span>
+        <span class="elig-badge elig-not_eligible">প্রযোজ্য নয়</span>
+        <span>Not open to your selected district/upazila</span>
+      </div>
+    </section>
+
+    <section class="tabs-section" aria-label="Shortlist categories">
+      <div class="tablist" role="tablist" aria-label="Job status views">
+        <button
+          type="button"
+          role="tab"
+          id="tab-active"
+          aria-selected="true"
+          tabindex="0"
+          data-tab="active"
+        >
+          Active <span class="tab-count" id="count-active">0</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="tab-skipped"
+          aria-selected="false"
+          tabindex="-1"
+          data-tab="skipped"
+        >
+          Skipped (Experience/Other) <span class="tab-count" id="count-skipped">0</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id="tab-expired"
+          aria-selected="false"
+          tabindex="-1"
+          data-tab="expired"
+        >
+          Expired <span class="tab-count" id="count-expired">0</span>
+        </button>
+      </div>
+
+      <p id="results-summary" class="results-summary" aria-live="polite"></p>
+
+      <div class="tab-panels">
+        <div role="tabpanel" id="panel-active" aria-labelledby="tab-active" tabindex="0">
+          <div id="list-active" class="card-grid"></div>
+        </div>
+
+        <div role="tabpanel" id="panel-skipped" aria-labelledby="tab-skipped" hidden="until-found">
+          <div class="panel-inner">
+            <details class="skipped-accordion" open>
+              <summary>Near-matches excluded due to experience or extra requirements</summary>
+              <p class="accordion-hint">
+                These posts matched SSC-level wording (or were closely related) but were filtered out by your
+                <code>config/requirements.json</code> rules. Review anytime so you never miss a borderline opportunity.
+              </p>
+              <div id="list-skipped" class="card-grid"></div>
+            </details>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-expired" aria-labelledby="tab-expired" hidden="until-found">
+          <div id="list-expired" class="card-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Data sourced from <a href="https://alljobs.teletalk.com.bd/jobs?keyword=&amp;orgid=1" target="_blank" rel="noopener noreferrer">alljobs.teletalk.com.bd</a>.
+        Always verify final eligibility and deadlines directly on the official PDF circular before applying.
+      </p>
+      <p class="footer-meta" id="footer-run-meta"></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

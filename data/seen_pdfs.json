@@ -1,0 +1,52 @@
+{
+  "urls": {
+    "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795944844593.pdf": {
+      "sha256": "16421ada00fcc7ae4007b0e1605e46173f86c96cb62b0e3d11feb435042a180c",
+      "org_id": 1181,
+      "adv_no": "14.31.00000.207.11.0001.26.69",
+      "content_length": 6026601,
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": true
+    },
+    "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798524465768.pdf": {
+      "sha256": "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577",
+      "org_id": 635,
+      "adv_no": "46.207.000.03.01.635.2024-1061",
+      "content_length": 4139144,
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": false
+    }
+  },
+  "org_adv_keys": {
+    "1181|14.31.00000.207.11.0001.26.69|6026601": {
+      "sha256": "16421ada00fcc7ae4007b0e1605e46173f86c96cb62b0e3d11feb435042a180c",
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795944844593.pdf",
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": true
+    },
+    "635|46.207.000.03.01.635.2024-1061|4139144": {
+      "sha256": "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577",
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798524465768.pdf",
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": false
+    }
+  },
+  "hashes": {
+    "16421ada00fcc7ae4007b0e1605e46173f86c96cb62b0e3d11feb435042a180c": {
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795944844593.pdf",
+      "org_id": 1181,
+      "adv_no": "14.31.00000.207.11.0001.26.69",
+      "content_length": 6026601,
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": true
+    },
+    "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577": {
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798524465768.pdf",
+      "org_id": 635,
+      "adv_no": "46.207.000.03.01.635.2024-1061",
+      "content_length": 4139144,
+      "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": false
+    }
+  }
+}

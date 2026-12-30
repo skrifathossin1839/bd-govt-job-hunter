@@ -1,0 +1,72 @@
+name: Daily BD Govt Job Scan
+
+on:
+  schedule:
+    # 03:00 UTC = 09:00 AM Bangladesh Standard Time (BST, UTC+6)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Scan mode (daily = Posted Today, backfill = all Live Jobs)'
+        required: false
+        default: 'daily'
+        type: choice
+        options:
+          - daily
+          - backfill
+      max_new_pdfs:
+        description: 'Optional cap on unique new PDFs scanned per run (blank = no limit)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bd-govt-job-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run job circular hunter
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'daily' }}"
+          EXTRA_ARGS=""
+          if [ -n "${{ github.event.inputs.max_new_pdfs }}" ]; then
+            EXTRA_ARGS="--max-new-pdfs ${{ github.event.inputs.max_new_pdfs }}"
+          fi
+          python scraper/main.py --mode "$MODE" $EXTRA_ARGS
+
+      - name: Commit updated data files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json data/seen_pdfs.json data/last_run.json
+          if git diff --cached --quiet; then
+            echo "No changes to data/*.json"
+          else
+            git commit -m "chore: update job circular data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
