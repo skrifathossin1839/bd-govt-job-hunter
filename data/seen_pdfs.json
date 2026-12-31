@@ -15,6 +15,30 @@
       "content_length": 4139144,
       "checked_at": "2026-12-30T10:35:49+06:00",
       "circular_has_match": false
+    },
+    "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683837364.pdf": {
+      "sha256": "8fe708e7ab255325df4550ac5dbe113baee48c918c70763dbf6a4f37c37e6cef",
+      "org_id": 1196,
+      "adv_no": "25.43.0000.000.016.01.0001.24-542",
+      "content_length": 1887275,
+      "checked_at": "2026-12-31T16:04:46+06:00",
+      "circular_has_match": true
+    },
+    "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683336761.pdf": {
+      "sha256": "fbb59f18fd760a190a575311461eb7e305dff579d50c13496cc267da535c080f",
+      "org_id": 966,
+      "adv_no": "C.S.MUN/PROSHA/JANABAL NIYOUG(11-20 GRADE)/2026/10591",
+      "content_length": 2970485,
+      "checked_at": "2026-12-31T16:08:19+06:00",
+      "circular_has_match": false
+    },
+    "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682872192.pdf": {
+      "sha256": "534c12ddd7ead6610f5aa5f3f03908109bf750f7fb6d93a34d55bfec888bd136",
+      "org_id": 882,
+      "adv_no": "30.32.0000.021.11.007.23(10)/1101",
+      "content_length": 2098825,
+      "checked_at": "2026-12-31T16:11:42+06:00",
+      "circular_has_match": false
     }
   },
   "org_adv_keys": {
@@ -28,6 +52,24 @@
       "sha256": "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577",
       "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798524465768.pdf",
       "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": false
+    },
+    "1196|25.43.0000.000.016.01.0001.24-542|1887275": {
+      "sha256": "8fe708e7ab255325df4550ac5dbe113baee48c918c70763dbf6a4f37c37e6cef",
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683837364.pdf",
+      "checked_at": "2026-12-31T16:04:46+06:00",
+      "circular_has_match": true
+    },
+    "966|c.s.mun/prosha/janabalniyoug(11-20grade)/2026/10591|2970485": {
+      "sha256": "fbb59f18fd760a190a575311461eb7e305dff579d50c13496cc267da535c080f",
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683336761.pdf",
+      "checked_at": "2026-12-31T16:08:19+06:00",
+      "circular_has_match": false
+    },
+    "882|30.32.0000.021.11.007.23(10)/1101|2098825": {
+      "sha256": "534c12ddd7ead6610f5aa5f3f03908109bf750f7fb6d93a34d55bfec888bd136",
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682872192.pdf",
+      "checked_at": "2026-12-31T16:11:42+06:00",
       "circular_has_match": false
     }
   },
@@ -46,6 +88,30 @@
       "adv_no": "46.207.000.03.01.635.2024-1061",
       "content_length": 4139144,
       "checked_at": "2026-12-30T10:35:49+06:00",
+      "circular_has_match": false
+    },
+    "8fe708e7ab255325df4550ac5dbe113baee48c918c70763dbf6a4f37c37e6cef": {
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683837364.pdf",
+      "org_id": 1196,
+      "adv_no": "25.43.0000.000.016.01.0001.24-542",
+      "content_length": 1887275,
+      "checked_at": "2026-12-31T16:04:46+06:00",
+      "circular_has_match": true
+    },
+    "fbb59f18fd760a190a575311461eb7e305dff579d50c13496cc267da535c080f": {
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683336761.pdf",
+      "org_id": 966,
+      "adv_no": "C.S.MUN/PROSHA/JANABAL NIYOUG(11-20 GRADE)/2026/10591",
+      "content_length": 2970485,
+      "checked_at": "2026-12-31T16:08:19+06:00",
+      "circular_has_match": false
+    },
+    "534c12ddd7ead6610f5aa5f3f03908109bf750f7fb6d93a34d55bfec888bd136": {
+      "primary_pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682872192.pdf",
+      "org_id": 882,
+      "adv_no": "30.32.0000.021.11.007.23(10)/1101",
+      "content_length": 2098825,
+      "checked_at": "2026-12-31T16:11:42+06:00",
       "circular_has_match": false
     }
   }

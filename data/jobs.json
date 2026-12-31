@@ -431,7 +431,7 @@
     "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/1181?jobId=15490",
     "pdf_sha256": "16421ada00fcc7ae4007b0e1605e46173f86c96cb62b0e3d11feb435042a180c",
     "discovered_at": "2026-12-30T10:34:16+06:00",
-    "status": "active"
+    "status": "expired"
   },
   {
     "id": "GJOB15896-dscc",
@@ -479,6 +479,142 @@
     "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/635?jobId=15896",
     "pdf_sha256": "f4d320b0324f68f8b74e61818e11f13e40b5f5e8d8f0960f8df570c234636577",
     "discovered_at": "2026-12-30T10:34:56+06:00",
+    "status": "active"
+  },
+  {
+    "id": "GJOB15908-8fe708e7",
+    "organization": "সরকারি আবাসন পরিদপ্তর",
+    "apply_url": "http://dga.teletalk.com.bd",
+    "application_start": "৩১-১২-২০২৬, সকাল ১০.০০ মি:",
+    "application_end": "৩১-০১-২০২৭, বিকাল ০৫.০০ মি:",
+    "deadline_iso": "2027-01-31T11:00:00.000Z",
+    "advertisement_no": "25.43.0000.000.016.01.0001.24-542",
+    "circular_has_match": true,
+    "shortlisted_posts": [
+      {
+        "serial_no": "৫",
+        "post_title": "অফিস সহায়ক",
+        "grade_and_scale": "গ্রেড-২০, ২০০০০-৪৮৪০০/-",
+        "total_vacancies": "১৬",
+        "education_exact_text": "মাধ্যমিক স্কুল সার্টিফিকেট বা সমমানের পরীক্ষায় উত্তীর্ণ;",
+        "other_conditions": "None",
+        "experience_required": false,
+        "eligible_districts_summary": "সকল জেলা",
+        "eligible_units": [
+          {
+            "unit_name": "সরকারি আবাসন পরিদপ্তর",
+            "vacancies": "১৬",
+            "scope": "all_districts",
+            "eligible_districts_raw": "বাংলাদেশের সকল জেলা",
+            "user_eligibility": "eligible",
+            "eligibility_note": "সকল জেলা প্রযোজ্য"
+          }
+        ],
+        "matched_rule": "Educational qualification matches Secondary School Certificate (SSC) or equivalent"
+      }
+    ],
+    "skipped_near_matches": [
+      {
+        "serial_no": "১",
+        "post_title": "উচ্চমান সহকারী",
+        "skip_reason": "Requires Graduation (স্নাতক) degree"
+      },
+      {
+        "serial_no": "২",
+        "post_title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+        "skip_reason": "Requires Higher Secondary Certificate (HSC)"
+      },
+      {
+        "serial_no": "৩",
+        "post_title": "সহকারী হিসাবরক্ষক",
+        "skip_reason": "Requires HSC (Commerce)"
+      },
+      {
+        "serial_no": "৪",
+        "post_title": "গাড়িচালক",
+        "skip_reason": "Requires Class 8/JSC with driving license and vehicle driving experience"
+      }
+    ],
+    "pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683837364.pdf",
+    "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/1196?jobId=15908",
+    "pdf_sha256": "8fe708e7ab255325df4550ac5dbe113baee48c918c70763dbf6a4f37c37e6cef",
+    "discovered_at": "2026-12-31T16:04:46+06:00",
+    "status": "active"
+  },
+  {
+    "id": "GJOB15904-fbb59f18",
+    "organization": "সিভিল সার্জন কার্যালয়, মুন্সীগঞ্জ",
+    "apply_url": "http://csmun.teletalk.com.bd",
+    "application_start": "২৩/১২/২০২৪ খ্রি: সকাল ১০.০০ ঘটিকা",
+    "application_end": "২০/০১/২০২৫ খ্রি: বিকাল ৫.০০ ঘটিকা",
+    "deadline_iso": "2027-01-20T11:00:00.000Z",
+    "advertisement_no": "C.S.MUN/PROSHA/JANABAL NIYOUG(11-20 GRADE)/2026/10591",
+    "circular_has_match": false,
+    "shortlisted_posts": [],
+    "skipped_near_matches": [
+      {
+        "serial_no": "১",
+        "post_title": "পরিসংখ্যানবিদ",
+        "skip_reason": "Requires Bachelor degree (স্নাতক বা সমমানের ডিগ্রী)"
+      },
+      {
+        "serial_no": "২",
+        "post_title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান)"
+      },
+      {
+        "serial_no": "৩",
+        "post_title": "স্টোর কিপার",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান)"
+      },
+      {
+        "serial_no": "৪",
+        "post_title": "স্বাস্থ্য সহকারী",
+        "skip_reason": "Requires HSC (উচ্চ মাধ্যমিক সার্টিফিকেট বা সমমান)"
+      },
+      {
+        "serial_no": "৫",
+        "post_title": "গাড়ি চালক",
+        "skip_reason": "Requires JSC (জুনিয়র স্কুল সার্টিফিকেট) and driving license"
+      }
+    ],
+    "pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683336761.pdf",
+    "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/966?jobId=15904",
+    "pdf_sha256": "fbb59f18fd760a190a575311461eb7e305dff579d50c13496cc267da535c080f",
+    "discovered_at": "2026-12-31T16:08:19+06:00",
+    "status": "active"
+  },
+  {
+    "id": "GJOB15899-534c12dd",
+    "organization": "বাংলাদেশ পর্যটন করপোরেশন",
+    "apply_url": "https://parjatan.teletalk.com.bd",
+    "application_start": "৩১ ডিসেম্বর ২০২৩ সকাল ১০:০০টা",
+    "application_end": "২১ জানুয়ারি ২০২৪ বিকাল ৫:০০ টা",
+    "deadline_iso": "2027-01-21T11:00:00.000Z",
+    "advertisement_no": "30.32.0000.021.11.007.23(10)/1101",
+    "circular_has_match": false,
+    "shortlisted_posts": [],
+    "skipped_near_matches": [
+      {
+        "serial_no": "১",
+        "post_title": "সিনিয়র রিসিফশনিস্ট",
+        "skip_reason": "Requires Graduation degree (সর্বনিম্ন স্নাতক ডিগ্রী)"
+      },
+      {
+        "serial_no": "২",
+        "post_title": "জুনিয়র একাউন্টস এসিসট্যান্ট কাম ক্যাশিয়ার",
+        "skip_reason": "Requires HSC qualification (উচ্চ মাধ্যমিক পরীক্ষা পাস)"
+      },
+      {
+        "serial_no": "৩",
+        "post_title": "ডিশওয়াশার কাম মশালচি",
+        "skip_reason": "Requires Class 8 qualification (অষ্টম শ্রেণি)"
+      }
+    ],
+    "pdf_url": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682872192.pdf",
+    "job_page_url": "https://alljobs.teletalk.com.bd/jobs/government/882?jobId=15899",
+    "pdf_sha256": "534c12ddd7ead6610f5aa5f3f03908109bf750f7fb6d93a34d55bfec888bd136",
+    "discovered_at": "2026-12-31T16:11:42+06:00",
     "status": "active"
   }
 ]
