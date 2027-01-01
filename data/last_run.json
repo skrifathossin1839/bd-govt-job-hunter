@@ -1,15 +1,13 @@
 {
-  "last_checked": "2026-12-31T16:11:50+06:00",
+  "last_checked": "2027-01-01T16:29:54+06:00",
   "mode": "daily",
-  "status": "partial",
-  "jobs_listed": 13,
-  "detail_pages_checked": 13,
-  "unique_new_pdfs_scanned": 3,
-  "pdfs_skipped_cached": 9,
-  "new_matches_found": 1,
+  "status": "success",
+  "jobs_listed": 0,
+  "detail_pages_checked": 0,
+  "unique_new_pdfs_scanned": 0,
+  "pdfs_skipped_cached": 0,
+  "new_matches_found": 0,
   "total_active_circulars": 1,
   "total_active_posts": 1,
-  "errors": [
-    "Processing failed for GJOB15909 (https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683901094.pdf): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-  ]
+  "errors": []
 }
